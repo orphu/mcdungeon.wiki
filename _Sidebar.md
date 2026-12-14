@@ -8,6 +8,7 @@
 
 **Configuration**
 
+- [Configuration files](Configuration-Files)
 - [Config reference](Config-Reference)
 - [Feature types](Feature-Types)
   - Dungeons
