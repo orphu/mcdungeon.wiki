@@ -26,3 +26,8 @@
   - Treasure hunts
     - [Landmarks](Landmarks)
   - [Other types](Other-Types)
+
+**Development**
+
+- [Building features](Building-Features)
+- [Function reference](Function-Reference)
